@@ -1,0 +1,17 @@
+# Developed on Google Colab (Python 3.12). Versions are not pinned; adjust if there are conflicts.
+tensorflow
+keras
+torch
+transformers
+scikit-learn
+scipy
+pandas
+numpy
+openpyxl        # reads the corpus in .xlsx format
+matplotlib
+seaborn
+nltk
+lime
+shap
+wordcloud
+kagglehub       # downloads the SBW embeddings
